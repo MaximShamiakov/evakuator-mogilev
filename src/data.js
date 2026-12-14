@@ -4,7 +4,7 @@ export const CONTACTS = {
   phoneMain: "+375 (33) 626-04-20",
   phoneMainLink: "tel:+375336260420",
   phoneExtra: "+375 (44) 787-36-86",
-  phoneExtraLink: "tel:+375447873686",
+  phoneExtraLink: "tel:+375336260420",
   email: "cikctovdaniil@gmail.com",
   workHours: "Круглосуточно, 24/7, без выходных",
 };

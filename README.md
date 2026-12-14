@@ -1,70 +1,137 @@
-# Getting Started with Create React App
+# Эвакуатор 24/7 в Могилёве
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Одностраничный сайт для службы эвакуации автомобилей в Могилёве и по Беларуси.  
+Сделан на React + Tailwind CSS.
 
-## Available Scripts
+## 📋 Что на сайте
 
-In the project directory, you can run:
+- **Главный экран** — с фоновым фото эвакуатора и кнопками «Вызвать эвакуатор», «Услуги и цены».
+- **Услуги** — эвакуация, помощь после ДТП, заблокированные колёса, застрявшая машина.
+- **Стоимость** — тарифы: погрузка в Могилёве (80 BYN), за городом (80 BYN + 1,50 BYN/км).
+- **Помощь на дороге** — прикурить, заменить колесо, помочь с домкратом.
+- **География** — Могилёв, Беларусь, выезд в Россию.
+- **Шаги вызова** — 4 шага от звонка до приезда эвакуатора.
+- **Галерея работ** — фото с реальных вызовов (раскрывается по кнопке).
+- **FAQ** — частые вопросы (аккордеон).
+- **Контакты** — телефоны, режим работы, локация.
+- **Реквизиты** — отдельная страница `/rekvizity` с данными ИП.
 
-### `npm start`
+## 🛠 Технологии
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **React 19** — UI-библиотека
+- **React Router DOM** — маршрутизация (главная + реквизиты)
+- **Tailwind CSS** — стилизация
+- **Create React App** — сборка проекта
+- **Vercel** — хостинг (деплой)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📁 Структура проекта
 
-### `npm test`
+```text
+my-app/
+├── public/
+│   ├── works/              # Фото работ (1.png, 2.png, 3.jpg, ...)
+│   ├── hero-truck.jpg      # Фоновое фото главного экрана
+│   ├── logo-truck.webp     # Логотип
+│   ├── icon.svg            # Favicon
+│   ├── index.html          # HTML-шаблон с SEO-мета-тегами
+│   ├── sitemap.xml         # Карта сайта для поисковиков
+│   └── robots.txt          # Правила для поисковых роботов
+├── src/
+│   ├── components/         # Все компоненты (Header, Hero, Services, ...)
+│   ├── pages/              # Страницы (RekvizityPage)
+│   ├── data.js             # Единый источник данных (телефоны, цены, реквизиты)
+│   ├── App.js              # Роутинг
+│   ├── index.js            # Точка входа
+│   └── index.css           # Глобальные стили + Tailwind
+├── package.json
+├── tailwind.config.js
+└── postcss.config.js
+🚀 Как запустить локально
+Клонируйте репозиторий:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+bash
+git clone <ваш-репозиторий>
+cd my-app
+Установите зависимости:
 
-### `npm run build`
+bash
+npm install
+Запустите dev-сервер:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+bash
+npm start
+Откройте http://localhost:3000.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+📦 Как собрать и задеплоить
+Сборка
+bash
+npm run build
+Готовая сборка появится в папке build/.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Деплой на Vercel
+Зарегистрируйтесь на vercel.com через GitHub.
 
-### `npm run eject`
+Нажмите "Add New" → "Project".
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Импортируйте ваш GitHub-репозиторий.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Vercel автоматически определит Create React App и предложит настройки:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Framework Preset: Create React App
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Build Command: npm run build
 
-## Learn More
+Output Directory: build
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Нажмите "Deploy".
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Через 1–2 минуты получите ссылку вида https://evakuator-mogilev.vercel.app.
 
-### Code Splitting
+Обновление сайта
+После любого изменения кода:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+bash
+git add .
+git commit -m "Описание изменений"
+git push
+Vercel автоматически пересоберёт и обновит сайт.
 
-### Analyzing the Bundle Size
+✏️ Как менять данные
+Все телефоны, цены и реквизиты хранятся в одном файле — src/data.js.
+Чтобы изменить номер телефона или цену — откройте этот файл, измените значения, сохраните.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Пример:
 
-### Making a Progressive Web App
+javascript
+export const CONTACTS = {
+  phoneMain: "+--- (--) -- - -- - --",   // ← измените здесь
+  phoneMainLink: "tel:+------------", // ← и здесь
+  // ...
+};
+Изменения автоматически отразятся во всех компонентах (Header, Hero, Contact, Footer, Rekvizity, MobileCallBar, Faq).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+📸 Как добавить фото в галерею
+Положите новое фото в папку public/works/ (например, 9.jpg).
 
-### Advanced Configuration
+Откройте src/components/Gallery.jsx и добавьте путь в массив photos:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+javascript
+const photos = [
+  "/works/1.png",
+  "/works/2.png",
+  // ...
+  "/works/9.jpg", // ← добавьте новую строку
+];
+Сохраните — фото появится на сайте.
 
-### Deployment
+🔍 SEO
+В public/index.html прописаны мета-теги (title, description, keywords, Open Graph, Twitter Card).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+В public/sitemap.xml — карта сайта для поисковиков.
 
-### `npm run build` fails to minify
+В public/robots.txt — правила для роботов (разрешает индексацию).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+После деплоя добавьте сайт в Google Search Console и Яндекс.Вебмастер.
+
+
+© 2026 Эвакуатор 24/7. Все права защищены.

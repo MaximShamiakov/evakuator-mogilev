@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { CONTACTS } from '../data';
+// import { CONTACTS } from '../data';
 
 export default function Footer() {
   return (

@@ -1,16 +1,17 @@
 import { useState } from 'react';
 
 export default function Gallery() {
-  // Список всех фотографий. Чтобы добавить новую, просто допишите путь в этот массив.
   const photos = [
     "/works/1.png",
     "/works/2.png",
-    // "/works/3.jpg",
-    // "/works/4.jpg",
+    "/works/3.jpg",
+    "/works/4.jpg",
     // "/works/5.jpg",
     // "/works/6.jpg",
     // "/works/7.jpg",
     // "/works/8.jpg",
+    // "/works/9.jpg",
+    // "/works/10.jpg",
   ];
 
   const [isExpanded, setIsExpanded] = useState(false);
@@ -18,7 +19,7 @@ export default function Gallery() {
   const visiblePhotos = isExpanded ? photos : photos.slice(0, 2);
 
   return (
-    <section className="section bg-brand-black text-white gallery-section">
+    <section id="gallery" className="section bg-brand-black text-white gallery-section">
       <div className="container-custom">
         <div className="section-heading">
           <h2 className="section-title">Наша работа</h2>

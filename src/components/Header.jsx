@@ -42,6 +42,7 @@ export default function Header() {
             <Link to="/" state={{ scrollTo: 'services' }} className="flex items-center min-h-[44px] hover:underline whitespace-nowrap">Услуги</Link>
             <Link to="/" state={{ scrollTo: 'price' }} className="flex items-center min-h-[44px] hover:underline whitespace-nowrap">Стоимость</Link>
             <Link to="/" state={{ scrollTo: 'geo' }} className="flex items-center min-h-[44px] hover:underline whitespace-nowrap">География</Link>
+            <Link to="/" state={{ scrollTo: 'gallery' }} className="flex items-center min-h-[44px] hover:underline whitespace-nowrap">Фото</Link>
             <Link to="/" state={{ scrollTo: 'faq' }} className="flex items-center min-h-[44px] hover:underline whitespace-nowrap">Вопросы</Link>
             <Link to="/" state={{ scrollTo: 'contacts' }} className="flex items-center min-h-[44px] hover:underline whitespace-nowrap">Контакты</Link>
           </nav>
@@ -105,6 +106,7 @@ export default function Header() {
             </button>
           </div>
           
+          {/* Мобильное меню: уже есть «Фото», но проверим порядок */}
           <nav>
             <Link to="/" state={{ scrollTo: 'services' }} onClick={() => setIsOpen(false)} className="flex justify-between items-center border-b border-brand-rule py-[17px] text-xl font-semibold">Услуги <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></Link>
             <Link to="/" state={{ scrollTo: 'price' }} onClick={() => setIsOpen(false)} className="flex justify-between items-center border-b border-brand-rule py-[17px] text-xl font-semibold">Стоимость <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></Link>

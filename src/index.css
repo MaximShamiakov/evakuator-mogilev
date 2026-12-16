@@ -765,22 +765,33 @@ p {
   }
   .footer-inner {
     flex-wrap: wrap;
-    align-items: start;
-    gap: 26px 16px;
+    align-items: center;
+    gap: 20px 16px;
   }
   .footer-inner > .brand {
     flex: 1;
+    min-width: 0;
   }
   .footer-inner > p {
     flex: 100%;
     order: 4;
     font-size: 10px;
+    text-align: center;
   }
   .site-footer nav {
     order: 3;
-    gap: 26px;
+    gap: 20px;
     width: 100%;
     font-size: 11px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .site-footer nav > a {
+    min-height: 36px;
+  }
+  .back-top {
+    width: 40px;
+    height: 40px;
   }
 }
 
@@ -991,3 +1002,225 @@ a.button-outline:hover { color: var(--ink) !important; }
     height: 44px;
   }
 }
+
+
+/* ===== Маленькие экраны (до 360px) ===== */
+@media (max-width: 360px) {
+  .container-custom {
+    width: calc(100% - 24px);
+  }
+
+  .section {
+    padding-block: 48px;
+  }
+
+  .section-title {
+    font-size: clamp(20px, 5.6vw, 28px);
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+  }
+
+  .section-title > span {
+    display: block;
+    margin-top: 2px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 8.5vw, 42px) !important;
+    line-height: 1.05 !important;
+    letter-spacing: -0.035em;
+  }
+
+  .section-heading {
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .section-heading > p {
+    font-size: 12.5px;
+    line-height: 1.65;
+  }
+
+  .button {
+    min-height: 44px;
+    padding: 11px 14px;
+    font-size: 12.5px;
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 76px;
+  }
+
+  .brand-name {
+    font-size: 14px;
+  }
+
+  .brand-name > span {
+    font-size: 8.5px;
+  }
+
+  .hero-actions .button,
+  .hero .button {
+    width: 100%;
+  }
+
+  .price-value {
+    font-size: 68px;
+  }
+
+  .price-value span {
+    font-size: 17px;
+  }
+
+  .road-price > span {
+    font-size: 42px;
+  }
+
+  .road-price {
+    gap: 14px;
+  }
+
+  .facts strong {
+    font-size: 30px;
+  }
+
+  .facts strong small {
+    font-size: 15px;
+  }
+
+  .contact-phones strong {
+    font-size: clamp(17px, 5.2vw, 24px);
+  }
+
+  .messengers-block {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .messengers-label {
+    text-align: center;
+    white-space: normal;
+    font-size: 10px;
+  }
+
+  .messengers-icons {
+    gap: 14px;
+    flex: none;
+  }
+
+  .messenger-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .faq-item summary {
+    font-size: 13px;
+    padding-block: 16px;
+  }
+
+  .faq-item > p {
+    font-size: 12.5px;
+    padding-bottom: 18px;
+  }
+
+  .faq-layout {
+    gap: 24px;
+  }
+
+  .process-list h3 {
+    font-size: 15px;
+  }
+
+  .process-list p {
+    font-size: 12px;
+  }
+
+  .site-footer nav {
+    gap: 14px;
+    font-size: 10px;
+  }
+
+  .footer-inner > p {
+    font-size: 9px;
+  }
+
+  .mobile-call-bar {
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .mobile-call-bar .button {
+    min-height: 42px;
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .mobile-menu nav a {
+    font-size: 17px;
+    padding: 13px 0;
+  }
+
+  .menu-contact > a:not(.button) {
+    font-size: 17px;
+  }
+}
+
+  /* Шапка: уменьшаем высоту и отступы */
+  header .h-\[82px\] {
+    height: 64px !important;
+  }
+
+  header .h-\[92px\] {
+    height: 64px !important;
+  }
+
+  header .w-\[95px\] {
+    width: 70px !important;
+  }
+
+  header .w-\[120px\] {
+    width: 70px !important;
+  }
+
+  header .text-\[15px\] {
+    font-size: 13px !important;
+  }
+
+  header .text-\[18px\] {
+    font-size: 14px !important;
+  }
+
+  header .text-\[8px\] {
+    font-size: 7px !important;
+  }
+
+  header .text-\[10px\] {
+    font-size: 8px !important;
+  }
+
+  header .min-w-\[42px\] {
+    min-width: 36px !important;
+  }
+
+  header .min-h-\[42px\] {
+    min-height: 36px !important;
+  }
+
+  header .w-10 {
+    width: 36px !important;
+  }
+
+  header .h-10 {
+    height: 36px !important;
+  }
+
+  html, body {
+    overflow-x: hidden;
+  }
+
+  header {
+    max-width: 100vw;
+    overflow: hidden;
+  }

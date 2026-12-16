@@ -922,3 +922,72 @@ a:hover {
 a.button-primary:hover { color: var(--ink) !important; }
 a.button-dark:hover { color: #fff !important; }
 a.button-outline:hover { color: var(--ink) !important; }
+
+
+/* ===== Мессенджеры в контактах ===== */
+.messengers-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 12px;
+  flex-wrap: nowrap;
+}
+
+.messengers-label {
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.messengers-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex: 1;
+}
+
+.messenger-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.messenger-icon:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+.messenger-viber {
+  background: #7360F2;
+}
+
+.messenger-telegram {
+  background: #229ED9;
+}
+
+.messenger-whatsapp {
+  background: #25D366;
+}
+
+@media (max-width: 767px) {
+  .messengers-block {
+    gap: 10px;
+  }
+  .messengers-icons {
+    gap: 28px;
+  }
+  .messenger-icon {
+    width: 44px;
+    height: 44px;
+  }
+}

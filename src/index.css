@@ -26,7 +26,6 @@ body {
   line-height: 1.65;
 }
 
-/* Утилиты для шрифтов */
 .font-display {
   font-family: 'Russo One', sans-serif;
   font-weight: 400;
@@ -43,7 +42,6 @@ body {
   }
 }
 
-/* Заголовки секций */
 .section-title {
   font-family: 'Russo One', sans-serif;
   letter-spacing: -0.025em;
@@ -56,7 +54,6 @@ body {
   display: block;
 }
 
-/* Кнопки */
 .button {
   border: 1px solid transparent;
   border-radius: 4px;
@@ -120,7 +117,7 @@ h3 {
 p {
   color: var(--muted);
 }
-/* ===== Секции и сетки эталона ===== */
+
 .section {
   padding-block: 104px;
   scroll-margin-top: 20px;
@@ -156,6 +153,7 @@ p {
     font-size: 14px;
   }
 }
+
 .transport-strip {
   background: var(--paper);
   display: grid;
@@ -183,7 +181,7 @@ p {
     padding-top: 24px;
   }
 }
-/* ===== Тарифы ===== */
+
 .tariffs {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -295,7 +293,6 @@ p {
   .road-price small, .tariffs-note { font-size: 12px; }
 }
 
-/* ===== Помощь на месте ===== */
 .roadside-layout {
   display: grid;
   grid-template-columns: 1.15fr 1fr;
@@ -360,7 +357,6 @@ p {
   .facts-note { max-width: 330px; margin-top: 20px; font-size: 12px; }
 }
 
-/* ===== География ===== */
 .coverage-layout {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -453,7 +449,6 @@ p {
   .coverage-russia > span { font-size: 16px; }
 }
 
-/* ===== Шаги ===== */
 .process-list {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -491,7 +486,6 @@ p {
   .process-list p { max-width: 400px; font-size: 13px; }
 }
 
-/* ===== Галерея ===== */
 .gallery-section .section-heading > p {
   color: #b8b8b0;
   font-size: 14px;
@@ -541,7 +535,6 @@ p {
   .gallery-mosaic .gallery-item { grid-column: span 1; grid-row: span 2; }
 }
 
-/* ===== FAQ ===== */
 .faq-layout {
   display: grid;
   grid-template-columns: 1fr 1.3fr;
@@ -595,7 +588,6 @@ p {
   .faq-item > p { padding-bottom: 24px; font-size: 14px; }
 }
 
-/* ===== Контакты ===== */
 .contacts-section {
   background: var(--paper);
   position: relative;
@@ -681,8 +673,6 @@ p {
   .contacts-location { align-items: start; gap: 8px; padding-top: 22px; font-size: 12px; }
 }
 
-
-/* ===== Подвал ===== */
 .site-footer {
   padding-block: 42px;
   background: #fff;
@@ -795,7 +785,6 @@ p {
   }
 }
 
-/* ===== Мобильное меню (шторка) ===== */
 .mobile-menu {
   width: min(440px, 100%);
   max-width: 100%;
@@ -875,8 +864,6 @@ p {
   text-decoration: none;
 }
 
-
-/* ===== Мобильная панель вызова ===== */
 .mobile-call-bar {
   z-index: 25;
   border-top: 1px solid var(--rule);
@@ -934,8 +921,6 @@ a.button-primary:hover { color: var(--ink) !important; }
 a.button-dark:hover { color: #fff !important; }
 a.button-outline:hover { color: var(--ink) !important; }
 
-
-/* ===== Мессенджеры в контактах ===== */
 .messengers-block {
   display: flex;
   align-items: center;
@@ -1003,219 +988,9 @@ a.button-outline:hover { color: var(--ink) !important; }
   }
 }
 
-
 /* ===== Маленькие экраны (до 360px) ===== */
 @media (max-width: 360px) {
-  .container-custom {
-    width: calc(100% - 24px);
-  }
-
-  .section {
-    padding-block: 48px;
-  }
-
-  .section-title {
-    font-size: clamp(20px, 5.6vw, 28px);
-    letter-spacing: -0.035em;
-    line-height: 1.12;
-  }
-
-  .section-title > span {
-    display: block;
-    margin-top: 2px;
-  }
-
-  h1 {
-    font-size: clamp(30px, 8.5vw, 42px) !important;
-    line-height: 1.05 !important;
-    letter-spacing: -0.035em;
-  }
-
-  .section-heading {
-    gap: 14px;
-    margin-bottom: 20px;
-  }
-
-  .section-heading > p {
-    font-size: 12.5px;
-    line-height: 1.65;
-  }
-
-  .button {
-    min-height: 44px;
-    padding: 11px 14px;
-    font-size: 12.5px;
-    gap: 8px;
-  }
-
-  .brand-mark {
-    width: 76px;
-  }
-
-  .brand-name {
-    font-size: 14px;
-  }
-
-  .brand-name > span {
-    font-size: 8.5px;
-  }
-
-  .hero-actions .button,
-  .hero .button {
-    width: 100%;
-  }
-
-  .price-value {
-    font-size: 68px;
-  }
-
-  .price-value span {
-    font-size: 17px;
-  }
-
-  .road-price > span {
-    font-size: 42px;
-  }
-
-  .road-price {
-    gap: 14px;
-  }
-
-  .facts strong {
-    font-size: 30px;
-  }
-
-  .facts strong small {
-    font-size: 15px;
-  }
-
-  .contact-phones strong {
-    font-size: clamp(17px, 5.2vw, 24px);
-  }
-
-  .messengers-block {
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-
-  .messengers-label {
-    text-align: center;
-    white-space: normal;
-    font-size: 10px;
-  }
-
-  .messengers-icons {
-    gap: 14px;
-    flex: none;
-  }
-
-  .messenger-icon {
-    width: 38px;
-    height: 38px;
-  }
-
-  .faq-item summary {
-    font-size: 13px;
-    padding-block: 16px;
-  }
-
-  .faq-item > p {
-    font-size: 12.5px;
-    padding-bottom: 18px;
-  }
-
-  .faq-layout {
-    gap: 24px;
-  }
-
-  .process-list h3 {
-    font-size: 15px;
-  }
-
-  .process-list p {
-    font-size: 12px;
-  }
-
-  .site-footer nav {
-    gap: 14px;
-    font-size: 10px;
-  }
-
-  .footer-inner > p {
-    font-size: 9px;
-  }
-
-  .mobile-call-bar {
-    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
-  }
-
-  .mobile-call-bar .button {
-    min-height: 42px;
-    padding: 9px 12px;
-    font-size: 12px;
-  }
-
-  .mobile-menu nav a {
-    font-size: 17px;
-    padding: 13px 0;
-  }
-
-  .menu-contact > a:not(.button) {
-    font-size: 17px;
-  }
-}
-
-  /* Шапка: уменьшаем высоту и отступы */
-  header .h-\[82px\] {
-    height: 64px !important;
-  }
-
-  header .h-\[92px\] {
-    height: 64px !important;
-  }
-
-  header .w-\[95px\] {
-    width: 70px !important;
-  }
-
-  header .w-\[120px\] {
-    width: 70px !important;
-  }
-
-  header .text-\[15px\] {
-    font-size: 13px !important;
-  }
-
-  header .text-\[18px\] {
-    font-size: 14px !important;
-  }
-
-  header .text-\[8px\] {
-    font-size: 7px !important;
-  }
-
-  header .text-\[10px\] {
-    font-size: 8px !important;
-  }
-
-  header .min-w-\[42px\] {
-    min-width: 36px !important;
-  }
-
-  header .min-h-\[42px\] {
-    min-height: 36px !important;
-  }
-
-  header .w-10 {
-    width: 36px !important;
-  }
-
-  header .h-10 {
-    height: 36px !important;
-  }
-
+  /* Убираем горизонтальное переполнение */
   html, body {
     overflow-x: hidden;
   }
@@ -1224,3 +999,175 @@ a.button-outline:hover { color: var(--ink) !important; }
     max-width: 100vw;
     overflow: hidden;
   }
+
+  .container-custom {
+    width: calc(100% - 24px);
+  }
+  .section {
+    padding-block: 48px;
+  }
+  .section-title {
+    font-size: clamp(20px, 5.6vw, 28px);
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+  }
+  .section-title > span {
+    display: block;
+    margin-top: 2px;
+  }
+  h1 {
+    font-size: clamp(30px, 8.5vw, 42px) !important;
+    line-height: 1.05 !important;
+    letter-spacing: -0.035em;
+  }
+  .section-heading {
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .section-heading > p {
+    font-size: 12.5px;
+    line-height: 1.65;
+  }
+  .button {
+    min-height: 44px;
+    padding: 11px 14px;
+    font-size: 12.5px;
+    gap: 8px;
+  }
+  .brand-mark {
+    width: 76px;
+  }
+  .brand-name {
+    font-size: 14px;
+  }
+  .brand-name > span {
+    font-size: 8.5px;
+  }
+  .hero-actions .button,
+  .hero .button {
+    width: 100%;
+  }
+  .price-value {
+    font-size: 68px;
+  }
+  .price-value span {
+    font-size: 17px;
+  }
+  .road-price > span {
+    font-size: 42px;
+  }
+  .road-price {
+    gap: 14px;
+  }
+  .facts strong {
+    font-size: 30px;
+  }
+  .facts strong small {
+    font-size: 15px;
+  }
+  .contact-phones strong {
+    font-size: clamp(17px, 5.2vw, 24px);
+  }
+  .messengers-block {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .messengers-label {
+    text-align: center;
+    white-space: normal;
+    font-size: 10px;
+  }
+  .messengers-icons {
+    gap: 14px;
+    flex: none;
+  }
+  .messenger-icon {
+    width: 38px;
+    height: 38px;
+  }
+  .faq-item summary {
+    font-size: 13px;
+    padding-block: 16px;
+  }
+  .faq-item > p {
+    font-size: 12.5px;
+    padding-bottom: 18px;
+  }
+  .faq-layout {
+    gap: 24px;
+  }
+  .process-list h3 {
+    font-size: 15px;
+  }
+  .process-list p {
+    font-size: 12px;
+  }
+  .site-footer nav {
+    gap: 14px;
+    font-size: 10px;
+  }
+  .footer-inner > p {
+    font-size: 9px;
+  }
+  .mobile-call-bar {
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+  .mobile-call-bar .button {
+    min-height: 42px;
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+  .mobile-menu nav a {
+    font-size: 17px;
+    padding: 13px 0;
+  }
+  .menu-contact > a:not(.button) {
+    font-size: 17px;
+  }
+
+  /* ===== Шапка на очень маленьких экранах (≤360px) ===== */
+  header .h-\[82px\],
+  header .h-\[92px\] {
+    height: 56px !important;
+  }
+
+  header .w-\[95px\],
+  header .w-\[120px\] {
+    width: 64px !important;
+  }
+
+  header .text-\[15px\] {
+    font-size: 12px !important;
+  }
+
+  header .text-\[18px\] {
+    font-size: 13px !important;
+  }
+
+  header .text-\[8px\],
+  header .text-\[10px\] {
+    font-size: 7px !important;
+  }
+
+  header .min-w-\[42px\],
+  header .min-h-\[42px\] {
+    min-width: 34px !important;
+    min-height: 34px !important;
+  }
+
+  header .w-10,
+  header .h-10 {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  header .gap-2 {
+    gap: 6px !important;
+  }
+
+  header .gap-2\.5 {
+    gap: 6px !important;
+  }
+}

@@ -9,6 +9,8 @@ export default function Hero() {
           src="/hero-truck.jpg" 
           alt="Эвакуатор" 
           className="w-full h-full object-cover object-[70%_50%]"
+          fetchPriority="high"
+          loading="eager"
         />
         <div 
           className="absolute inset-0" 
@@ -71,6 +73,8 @@ export default function Hero() {
               src="/hero-truck.jpg" 
               alt="Эвакуатор" 
               className="w-full h-full object-cover object-[78%_50%]"
+              fetchPriority="high"
+              loading="eager"
             />
             <div className="absolute bottom-0 left-0 w-full z-20 flex items-center justify-between gap-5 h-[58px] px-4 border-t border-white/20 text-[10px] text-[#c9c9c1] bg-brand-black/80 backdrop-blur-sm">
               <span className="flex items-center gap-2">

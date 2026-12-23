@@ -7,7 +7,7 @@ export default function Gallery() {
     "/works/3.jpg",
     "/works/4.jpg",
     "/works/5.jpg",
-    "/works/6.jpg",
+    // "/works/6.jpg",
   ];
 
   const [isExpanded, setIsExpanded] = useState(false);
@@ -30,6 +30,7 @@ export default function Gallery() {
                 alt={`Работа ${index + 1}`}
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                 loading="lazy"
+                decoding="async"
               />
             </div>
           ))}

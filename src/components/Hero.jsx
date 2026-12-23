@@ -20,7 +20,6 @@ export default function Hero() {
 
       <div className="container-custom relative z-10">
         
-        {/* Мобильная версия */}
         <div className="lg:hidden flex flex-col pt-[38px]">
           <div className="relative z-10 pb-8">
             <h1 className="font-display italic leading-[1.12] tracking-[-0.03em]" style={{ fontSize: 'clamp(42px, 11vw, 68px)' }}>
@@ -32,7 +31,6 @@ export default function Hero() {
               Перевезём автомобиль до 3 тонн по Беларуси. <strong>Вызвать эвакуатор в Могилёве</strong> — круглосуточно, быстро, недорого.
             </p>
 
-            {/* Кнопки: на мобильных в одну колонку, с 640px — в ряд */}
             <div className="flex flex-col gap-[10px] mt-[24px] sm:flex-row">
               <a href={CONTACTS.phoneMainLink} className="button button-primary pointer-events-auto flex-1 min-h-[50px] px-4 text-[13px]">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -92,7 +90,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Десктопная версия (без изменений) */}
         <div className="hidden lg:flex relative flex-col min-h-[720px] pt-[62px]">
           <div className="pointer-events-none pb-12">
             <h1 className="font-display italic leading-[1.07] tracking-[-0.035em]" style={{ fontSize: 'clamp(56px, 6.8vw, 96px)' }}>

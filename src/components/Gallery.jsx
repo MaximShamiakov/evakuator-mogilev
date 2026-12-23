@@ -2,16 +2,12 @@ import { useState } from 'react';
 
 export default function Gallery() {
   const photos = [
-    "/works/1.png",
-    "/works/2.png",
+    "/works/1.jpg?v=2",
+    "/works/2.jpg?v=2",
     "/works/3.jpg",
     "/works/4.jpg",
     "/works/5.jpg",
     "/works/6.jpg",
-    // "/works/7.jpg",
-    // "/works/8.jpg",
-    // "/works/9.jpg",
-    // "/works/10.jpg",
   ];
 
   const [isExpanded, setIsExpanded] = useState(false);
